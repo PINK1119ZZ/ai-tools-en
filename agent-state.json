@@ -1,7 +1,28 @@
 {
-  "lastUpdated": "2026-12-16T04:00:00Z",
+  "lastUpdated": "2026-12-17T04:00:00Z",
   "status": "active",
   "agentLog": [
+    {
+      "date": "2026-12-17",
+      "action": "published",
+      "file": "posts/best-ai-tools-for-online-tutors-2026.html",
+      "title": "9 Best AI Tools for Online Tutors in 2026",
+      "keywords": [
+        "best AI tools for online tutors 2026",
+        "AI tutoring tools",
+        "online tutor software",
+        "AI lesson planning tools"
+      ],
+      "affiliateLinks": [
+        "CapCut",
+        "Systeme.io",
+        "Cloudways",
+        "Gumroad",
+        "DataCamp",
+        "NordVPN"
+      ],
+      "notes": "Published a fact-checked, privacy-conscious guide without fabricated tests or performance claims; added comparison, selection guidance, suggested stacks, FAQ schema, affiliate disclosure, and gradient CTA buttons. Updated homepage index and sitemap."
+    },
     {
       "date": "2026-12-16",
       "action": "internal-links",
@@ -131,6 +152,12 @@
     }
   ],
   "publishedPosts": [
+    {
+      "slug": "best-ai-tools-for-online-tutors-2026",
+      "url": "https://pink1119zz.github.io/ai-tools-en/posts/best-ai-tools-for-online-tutors-2026.html",
+      "publishedAt": "2026-12-17",
+      "title": "9 Best AI Tools for Online Tutors in 2026"
+    },
     {
       "slug": "best-ai-tools-for-freelance-graphic-designers-2026",
       "url": "https://pink1119zz.github.io/ai-tools-en/posts/best-ai-tools-for-freelance-graphic-designers-2026.html",
